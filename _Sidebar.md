@@ -1,0 +1,4 @@
+## Endpoints
+* ChampionName
+* ChampionShortList
+* ChampionFullList
