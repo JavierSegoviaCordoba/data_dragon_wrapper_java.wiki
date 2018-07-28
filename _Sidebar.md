@@ -1,4 +1,4 @@
 ## Endpoints
-* ChampionName
-* ChampionShortList
-* ChampionFullList
+* ChampionName: /champion/ChampionName.json
+* ChampionShortList: /champion.json
+* ChampionFullList: /championFull.json
