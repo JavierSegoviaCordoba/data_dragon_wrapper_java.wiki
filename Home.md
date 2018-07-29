@@ -1,6 +1,8 @@
 ## Summary of how this library works
 
-Check the pages of this wiki to see the structure of this library, the endpoints, the objects and the methods.
+- Check the pages of this wiki to see the structure of this library, the endpoints, the objects and the methods.
+- All methods have their respective asynchronous method, for example:
+    - `getChampion(...)` and `getChampionAsync(...)`
 
 ### Any method has this parameters structure:
 
@@ -92,3 +94,5 @@ dataDragon.getItemList(Locale.ES_ES, Platform.EUW.getVersion(), new ItemMethods.
     }
 });
 ```
+
+The above methods can be async too, just use the same method with Async at the end, for example, `getItemListAsync(...)`;
