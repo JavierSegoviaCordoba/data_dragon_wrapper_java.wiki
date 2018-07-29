@@ -1,4 +1,4 @@
-# Summary of how this library works for all methods
+# Summary of how this library works
 
 ## Any method has this parameters structure:
 
