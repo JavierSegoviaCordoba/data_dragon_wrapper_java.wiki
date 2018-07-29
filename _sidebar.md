@@ -1,0 +1,10 @@
+1. [Home](https://github.com/JavierSegoviaCordoba/data_dragon_wrapper_java/wiki)
+
+2. [Endpoints](https://github.com/JavierSegoviaCordoba/data_dragon_wrapper_java/wiki/1.-Endpoints)
+    - [API](https://github.com/JavierSegoviaCordoba/data_dragon_wrapper_java/wiki/2.-API)
+        - [VersionsList]()
+    - [CDN](https://github.com/JavierSegoviaCordoba/data_dragon_wrapper_java/wiki/3.-cdn)
+        - [Champion]()
+        - [ChampionShortLit]()
+        - [ChampionFullList]()
+- [REALMS]()
