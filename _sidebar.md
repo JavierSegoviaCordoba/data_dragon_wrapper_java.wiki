@@ -7,5 +7,3 @@
         - [ChampionShortLit](https://github.com/JavierSegoviaCordoba/data_dragon_wrapper_java/wiki/2.2.2.-ChampionShortList)
         - [ChampionFullList](https://github.com/JavierSegoviaCordoba/data_dragon_wrapper_java/wiki/2.2.3.-ChampionFullList)
     - [REALMS]()
-
-
