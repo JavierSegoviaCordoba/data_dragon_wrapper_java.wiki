@@ -1,14 +1,14 @@
-# Summary of how this library works
+## Summary of how this library works
 
-## Any method has this parameters structure:
+### Any method has this parameters structure:
 
 - The first parameter is the name/key/id of the object you are fetching (if neccesary)
 - If you want a custom Locale and Version, you can put them in the second and third (first and second if the method hasn't name/key/id)
 - The last parameter is always a new... interface
 
-## The next example methods are a summary of all possibilities.
+### The next example methods are a summary of all possibilities.
 
-### Get the champion Graves
+#### Get the champion Graves
 
 ```java
 dataDragon.getChampion("Graves", new ChampionMethods.ChampionInterface() {
@@ -29,7 +29,7 @@ dataDragon.getChampion("Graves", new ChampionMethods.ChampionInterface() {
 });
 ```
 
-### Get the champion Graves in Spanish with the EUW server version
+#### Get the champion Graves in Spanish with the EUW server version
 
 ```java
 dataDragon.getChampion("Graves", Locale.ES_ES, Platform.EUW.getVersion(),
@@ -49,7 +49,7 @@ dataDragon.getChampion("Graves", Locale.ES_ES, Platform.EUW.getVersion(),
     });
 ```
 
-### Get a list of items
+#### Get a list of items
 
 ```java
 dataDragon.getItemList(new ItemMethods.ItemListInterface() {
@@ -70,7 +70,7 @@ dataDragon.getItemList(new ItemMethods.ItemListInterface() {
 });
 ```
 
-### Get a list of items in Spanish for the EUW server version
+#### Get a list of items in Spanish for the EUW server version
 
 ```java
 dataDragon.getItemList(Locale.ES_ES, Platform.EUW.getVersion(), new ItemMethods.ItemListInterface() {

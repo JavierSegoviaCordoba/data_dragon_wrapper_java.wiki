@@ -1,12 +1,10 @@
-# Endpoints
-
 The structure of objects and methods is as follows:
 
-## API
+### API
 
 - versions: https://ddragon.leagueoflegends.com/api/versions.json
 
-## CDN
+### CDN
 
 - Champion: https://ddragon.leagueoflegends.com/cdn/8.14.1/data/en_US/champion/Aatrox.json (ChampionName.json)
 - ChampionShortList: https://ddragon.leagueoflegends.com/cdn/8.14.1/data/en_US/champion.json
@@ -20,5 +18,5 @@ The structure of objects and methods is as follows:
 - Sticker: https://ddragon.leagueoflegends.com/cdn/8.14.1/data/en_US/sticker.json
 - SummonerSpell: https://ddragon.leagueoflegends.com/cdn/8.14.1/data/en_US/summoner.json
 
-## REALMS
+### REALMS
 - Realms: https://ddragon.leagueoflegends.com/realms/na.json (region.json)
