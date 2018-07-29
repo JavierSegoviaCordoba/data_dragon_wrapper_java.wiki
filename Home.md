@@ -8,4 +8,4 @@
 
 - The first parameter is the name/key/id of the object you are fetching (if neccesary).
 - If you want a custom Locale and Version, you can put them in the second and third (first and second if the method hasn't name/key/id).
-- The last parameter is always a new... interface (just let the IDE fill it for you).
+- The last parameter is always a new... interface (just let the IDE do it for you).
