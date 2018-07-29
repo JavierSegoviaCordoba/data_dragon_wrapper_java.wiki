@@ -1,5 +1,7 @@
 ## Summary of how this library works
 
+Check the pages of this wiki to see the structure of this library, the endpoints, the objects and the methods.
+
 ### Any method has this parameters structure:
 
 - The first parameter is the name/key/id of the object you are fetching (if neccesary)
